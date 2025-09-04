@@ -28,7 +28,7 @@ export default {
 </script>
 
 <template>
-  <aside class="px-[100px] py-[47px]">
+  <aside class="px-5 py-14 lg:px-[100px] lg:py-[47px]">
     <img src="/Logo.svg" alt="logo" />
     <div class="my-20 flex flex-col gap-y-8 font-neue">
       <h1 class="text-[64px] leading-[60px] font-medium text-[#1543B3]">

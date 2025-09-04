@@ -16,7 +16,7 @@ export default {
     <div class="basis-full lg:basis-[40%]">
       <Sidebar />
     </div>
-    <div class="basis-full lg:basis-[60%]">
+    <div class="basis-full lg:basis-[60%] hidden lg:inline-block">
       <img src="/Card.png" alt="Card" class="mt-[-60px] w-full" />
     </div>
   </main>
